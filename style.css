@@ -1,0 +1,35 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: popins  sans-serif;
+list-style: none;
+text-decoration: none;
+}
+
+.contanier{
+max-width: 1200px;
+margin: auto;
+padding: 0 20px;
+}
+
+body{
+    background-color: black;
+}
+ 
+.logo img{
+    width: 56px;
+}
+
+.nav-bar{
+    display: flex;
+    align-items: center;
+    justify-items: space-between;
+    padding: 20px 0;
+}
+
+.nav_right, .lang{
+    display: flex;
+    align-items: center;
+    
+}
